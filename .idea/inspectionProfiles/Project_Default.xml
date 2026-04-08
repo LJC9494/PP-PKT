@@ -1,0 +1,58 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="PyPackageRequirementsInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredPackages">
+        <value>
+          <list size="45">
+            <item index="0" class="java.lang.String" itemvalue="opentelemetry-instrumentation-anthropic" />
+            <item index="1" class="java.lang.String" itemvalue="opentelemetry-instrumentation-chromadb" />
+            <item index="2" class="java.lang.String" itemvalue="opentelemetry-instrumentation-qdrant" />
+            <item index="3" class="java.lang.String" itemvalue="opentelemetry-instrumentation-groq" />
+            <item index="4" class="java.lang.String" itemvalue="traceloop-sdk" />
+            <item index="5" class="java.lang.String" itemvalue="opentelemetry-instrumentation-llamaindex" />
+            <item index="6" class="java.lang.String" itemvalue="opentelemetry-instrumentation-openai" />
+            <item index="7" class="java.lang.String" itemvalue="opentelemetry-instrumentation-watsonx" />
+            <item index="8" class="java.lang.String" itemvalue="opentelemetry-instrumentation-openai-agents" />
+            <item index="9" class="java.lang.String" itemvalue="opentelemetry-instrumentation-together" />
+            <item index="10" class="java.lang.String" itemvalue="starlette" />
+            <item index="11" class="java.lang.String" itemvalue="tenacity" />
+            <item index="12" class="java.lang.String" itemvalue="anthropic" />
+            <item index="13" class="java.lang.String" itemvalue="opentelemetry-instrumentation-voyageai" />
+            <item index="14" class="java.lang.String" itemvalue="opentelemetry-instrumentation-crewai" />
+            <item index="15" class="java.lang.String" itemvalue="opentelemetry-instrumentation-haystack" />
+            <item index="16" class="java.lang.String" itemvalue="huggingface_hub" />
+            <item index="17" class="java.lang.String" itemvalue="opentelemetry-instrumentation-ollama" />
+            <item index="18" class="java.lang.String" itemvalue="opentelemetry-instrumentation-transformers" />
+            <item index="19" class="java.lang.String" itemvalue="opentelemetry-instrumentation-mistralai" />
+            <item index="20" class="java.lang.String" itemvalue="opentelemetry-instrumentation-agno" />
+            <item index="21" class="java.lang.String" itemvalue="opentelemetry-instrumentation-sagemaker" />
+            <item index="22" class="java.lang.String" itemvalue="opentelemetry-instrumentation-langchain" />
+            <item index="23" class="java.lang.String" itemvalue="opentelemetry-instrumentation-replicate" />
+            <item index="24" class="java.lang.String" itemvalue="opentelemetry-instrumentation-cohere" />
+            <item index="25" class="java.lang.String" itemvalue="opentelemetry-instrumentation-writer" />
+            <item index="26" class="java.lang.String" itemvalue="python-socketio" />
+            <item index="27" class="java.lang.String" itemvalue="opentelemetry-instrumentation-pinecone" />
+            <item index="28" class="java.lang.String" itemvalue="fastapi" />
+            <item index="29" class="java.lang.String" itemvalue="opentelemetry-instrumentation-milvus" />
+            <item index="30" class="java.lang.String" itemvalue="opentelemetry-instrumentation-mcp" />
+            <item index="31" class="java.lang.String" itemvalue="opentelemetry-instrumentation-alephalpha" />
+            <item index="32" class="java.lang.String" itemvalue="opentelemetry-instrumentation-lancedb" />
+            <item index="33" class="java.lang.String" itemvalue="grpcio" />
+            <item index="34" class="java.lang.String" itemvalue="opentelemetry-instrumentation-marqo" />
+            <item index="35" class="java.lang.String" itemvalue="opentelemetry-instrumentation-google-generativeai" />
+            <item index="36" class="java.lang.String" itemvalue="opentelemetry-instrumentation-bedrock" />
+            <item index="37" class="java.lang.String" itemvalue="opentelemetry-instrumentation-weaviate" />
+            <item index="38" class="java.lang.String" itemvalue="opentelemetry-instrumentation-vertexai" />
+            <item index="39" class="java.lang.String" itemvalue="python-engineio" />
+            <item index="40" class="java.lang.String" itemvalue="h11" />
+            <item index="41" class="java.lang.String" itemvalue="pyautogen" />
+            <item index="42" class="java.lang.String" itemvalue="openai" />
+            <item index="43" class="java.lang.String" itemvalue="uvicorn" />
+            <item index="44" class="java.lang.String" itemvalue="async-timeout" />
+          </list>
+        </value>
+      </option>
+    </inspection_tool>
+  </profile>
+</component>
